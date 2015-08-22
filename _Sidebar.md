@@ -1,4 +1,4 @@
 - [Home](Home)
-- [Website Structure](websitestructure)
-- [Administration](administration)
-- [Developing](developing)
+- [Website Structure](Website Structure)
+- [Administration](Administration)
+- [Developing](Developing)
