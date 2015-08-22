@@ -1,0 +1,1 @@
+Public Domain (2015-*) [HoneyChan](http://www.honeychan.net)
