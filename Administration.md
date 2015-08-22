@@ -1,5 +1,3 @@
-# Administration
-
 This page is meant to list the current HoneyChan staff and provide information on how to deal with/become/dispute an Administrator.
 
 ## Staff Index
