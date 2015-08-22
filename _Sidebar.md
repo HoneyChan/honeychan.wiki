@@ -1,4 +1,3 @@
 - [Home](Home)
-- [Website Structure](Website Structure)
+- [HoneyChan Development](HoneyChan Development)
 - [Administration](Administration)
-- [Developing](Developing)
